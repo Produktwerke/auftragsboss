@@ -150,6 +150,13 @@ laufende `dev:editor`/`dev`-Tasks stoppen.
 >   03:15 läuft, Rückspiel-Probe 01.11. bestanden inklusive Kopie außer Haus, Wachhund stündlich ohne Alarm, Platte 8 % von 87 GB.
 >   Zwei Zeilen in der Update-Ausgabe sehen schlimm aus, sind harmlos: `[: Illegal number: yes` (Schnitzer im AppArmor-Skript von
 >   Ubuntu, Profile wurden danach geladen) und „Detected old npm client, removing" (Node bringt sein npm selbst mit).
+>   PATCH-TAG 01.12.2026 ERLEDIGT (Dirk, Erinnerungsmail 09:00 mit 27 offenen Updates; `apt full-upgrade` 12:30, Neustart 12:31):
+>   Kernel 6.8.0-147 → 151, Node 24.23.0, npm 11.21.3, Caddy 2.11.9, PM2 7.0.3. Wie im November startete das Update die App erst
+>   selbst neu (11:31:09 UTC), dann kam der Systemneustart; danach alle sechs Jobs angemeldet, pm2 läuft als `auftragsboss`,
+>   `/health` extern (Dirk, UptimeRobot) und lokal `"db":"ok"`, quick_check ok, 0 Updates offen, kein Neustart angefordert,
+>   Fehlerlog des Tages leer, Caddy/cron/fail2ban/sshd laufen. Backup 03:15 (4,7 MB) und Rückspiel-Probe 04:45 inklusive Kopie
+>   außer Haus bestanden, Herzschlag gemeldet, Platte 8 % von 87 GB. Nachkontrolle nur lesend per ssh-Skript über stdin (ohne su,
+>   ohne systemctl); Server-Zeiten sind UTC. Nächster Patch-Tag: 01.01.2027, Mail kommt automatisch.
 >   WAS WEITERLÄUFT, ohne Aufsicht zu brauchen: Backup täglich 03:15, Wachhund stündlich :20, Rückspiel-Probe am Monatsersten
 >   04:45, Patch-Tag-Erinnerung am Monatsersten 09:00. Die Patch-Mail kommt also weiter; abarbeiten, solange Kundendaten auf dem
 >   Server liegen (fünf Minuten, Ablauf siehe Mail und `scripts/RESTORE-RUNBOOK.md`).
